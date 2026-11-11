@@ -12,7 +12,8 @@ Mechanical design of Nomad, a modular Mars rover built by the KoNaR student robo
 - **Modular aluminum frame** — 6061 aluminum alloy with latch-fastened modules, so components can be swapped without tools.
 - **6-DOF manipulator with a tool changer** — custom 100:1 cycloidal gearboxes and quick tool exchange; the design is in the [chwytatron](https://github.com/Radek-Wojcik/chwytatron) repository.
 - **3D-printed composite wheels** — custom tread, checked with a finite-element simulation of the tire; a damaged wheel can be reprinted quickly.
-- **Active cooling for the computing units** — dual jet turbines keep the GPU and other electronics at working temperature.
+- **Active cooling for the computing units** — fans keep the GPU and other electronics at working temperature.
+- **Mass** — about 50 kg.
 
 ## Gallery
 
@@ -40,11 +41,11 @@ Mechanical design of Nomad, a modular Mars rover built by the KoNaR student robo
 
 ## My role
 
-Coordinated the mechanical engineering team of the rover through the whole design-to-manufacturing process (2024–2026). The mechanical team had five members, including me as coordinator. The electronics and software are developed by other members of the club.
+Coordinated the mechanical engineering team of the rover through the whole design-to-manufacturing process (2024–2026). The mechanical team had five members, including me as coordinator, in a project team of about ten people. The electronics and software are developed by other members of the club.
 
 ## Competitions
 
-The Nomad project took part in KoKoS 2025 (finalist in the Vehicle category), the Robotic Tournament in Rybnik (2025) and ENRICH 2025 in Zwentendorf, and was presented again at KoKoS 2026.
+The Nomad project won second place in the Freestyle category at RobotChallenge 2026 in Beijing and took part in KoKoS 2025 (finalist in the Vehicle category), the Robotic Tournament in Rybnik (2025) and ENRICH 2025 in Zwentendorf, and was presented again at KoKoS 2026.
 
 ## License
 
