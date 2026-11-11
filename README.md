@@ -40,7 +40,11 @@ Mechanical design of Nomad, a modular Mars rover built by the KoNaR student robo
 
 ## My role
 
-Coordinated the mechanical engineering team of the rover through the whole design-to-manufacturing process (2024–2026). The electronics and software are developed by other members of the club. [DO POTWIERDZENIA: zawody, w których rover startował, wyniki, rozmiar zespołu mechanicznego.]
+Coordinated the mechanical engineering team of the rover through the whole design-to-manufacturing process (2024–2026). The mechanical team had five members, including me as coordinator. The electronics and software are developed by other members of the club.
+
+## Competitions
+
+The Nomad project took part in KoKoS 2025 (finalist in the Vehicle category), the Robotic Tournament in Rybnik (2025) and ENRICH 2025 in Zwentendorf, and was presented again at KoKoS 2026.
 
 ## License
 
