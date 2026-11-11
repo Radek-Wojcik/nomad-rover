@@ -2,7 +2,7 @@
 
 Mechanical design of Nomad, a modular Mars rover built by the KoNaR student robotics club at Wrocław University of Science and Technology: chassis, independent suspension, 6-DOF manipulator, active cooling and all-terrain wheels.
 
-![License](https://img.shields.io/badge/license-MIT-blue) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-informational)
+![License](https://img.shields.io/badge/license-All%20rights%20reserved-red) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-informational)
 
 <img src="docs/assets/castrol-stand.jpg" alt="Nomad rover with its robotic arm raised on a display stand at an exhibition" width="450">
 
@@ -49,7 +49,7 @@ The Nomad project won second place in the Freestyle category at RobotChallenge 2
 
 ## License
 
-Distributed under the MIT License. See [LICENSE](LICENSE).
+Copyright (c) 2026 Radosław Wójcik. All rights reserved. No use, copying, modification or distribution without the author's written permission. See [LICENSE](LICENSE).
 
 ## Author
 
