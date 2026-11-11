@@ -4,7 +4,7 @@ Mechanical design of Nomad, a modular Mars rover built by the KoNaR student robo
 
 ![License](https://img.shields.io/badge/license-MIT-blue) ![CAD](https://img.shields.io/badge/CAD-Fusion%20360-informational)
 
-<img src="docs/assets/nomad-rover.jpg" alt="Nomad rover with its robotic arm raised, on a dark floor against a plain wall" width="500">
+<img src="docs/assets/castrol-stand.jpg" alt="Nomad rover with its robotic arm raised on a display stand at an exhibition" width="450">
 
 ## Key features
 
@@ -21,7 +21,7 @@ Mechanical design of Nomad, a modular Mars rover built by the KoNaR student robo
 <tr>
 <td><img src="docs/assets/rover-front.jpg" alt="Front view of the rover with the arm raised" width="300"></td>
 <td><img src="docs/assets/rover-side.jpg" alt="Side view of the rover showing the four-wheel suspension" width="400"></td>
-<td><img src="docs/assets/castrol-stand.jpg" alt="Nomad rover on a display stand at an exhibition" width="300"></td>
+<td><img src="docs/assets/nomad-rover.jpg" alt="Nomad rover with its robotic arm raised, on a dark floor against a plain wall" width="300"></td>
 </tr>
 <tr>
 <td><img src="docs/assets/electronics-bay.jpg" alt="Open electronics bay with modular boards in a rack" width="400"></td>
